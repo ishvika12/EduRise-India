@@ -1,0 +1,47 @@
+﻿{
+    "demoBookings":  [
+
+                     ],
+    "quizResults":  [
+                        {
+                            "id":  "65c82b6e-9387-4e40-ae04-ee54254b8c6e",
+                            "name":  "Student",
+                            "subject":  "Math",
+                            "total":  5,
+                            "score":  1,
+                            "createdAt":  "2026-06-18T09:36:50.3711759Z"
+                        },
+                        {
+                            "id":  "9ed4833c-67f8-4761-bfa9-3c105b17137f",
+                            "name":  "Student",
+                            "subject":  "Math",
+                            "total":  5,
+                            "score":  1,
+                            "createdAt":  "2026-06-18T09:38:15.4543288Z"
+                        },
+                        {
+                            "id":  "bf437306-8755-4c14-a0b2-f7f77d5c10a2",
+                            "name":  "Student",
+                            "subject":  "Hindi",
+                            "total":  5,
+                            "score":  1,
+                            "createdAt":  "2026-06-18T10:00:29.8614633Z"
+                        }
+                    ],
+    "users":  [
+
+              ],
+    "feedback":  [
+
+                 ],
+    "students":  {
+                     "count":  428,
+                     "history":  [
+                                     280,
+                                     316,
+                                     352,
+                                     389,
+                                     428
+                                 ]
+                 }
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive Class 10 quizzes with instant feedback, scoring, progress tracking, and leaderboard.">
+  <title>Quizzes | EduRise India</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+  <script src="/quiz.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="nav-wrap" aria-label="Main navigation"><a class="brand" href="/index.html"><span class="brand-mark">ER</span><span>EduRise India</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">☰</button><ul class="nav-links"><li><a href="/index.html">Home</a></li><li><a href="/courses.html">Courses</a></li><li><a aria-current="page" href="/quizzes.html">Quizzes</a></li><li><a href="/demo-classes.html">Demo Classes</a></li><li><a href="/team.html">Team</a></li><li><a href="/students.html">Students</a></li><li><a href="/feedback.html">Feedback</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/auth.html">Login</a></li></ul></nav></header>
+  <main id="main" class="page">
+    <header class="page-title"><h1>Class 10 Quizzes</h1><p>Five questions per subject with instant feedback, progress tracking, scoring, and database-backed leaderboard analytics.</p></header>
+    <section class="section quiz-layout">
+      <article class="card" aria-live="polite">
+        <div class="toolbar">
+          <label class="field">Subject<select id="quiz-subject"></select></label>
+          <label class="field">Student name<input id="student-name" autocomplete="name" placeholder="Your name"></label>
+        </div>
+        <p id="quiz-position" class="small"></p>
+        <div id="quiz-progress" class="progress" aria-label="Quiz progress"><span></span></div>
+        <h2 id="quiz-question"></h2>
+        <div id="quiz-choices"></div>
+        <p id="quiz-feedback" class="status"></p>
+        <p><strong>Score:</strong> <span id="quiz-score">0/5</span></p>
+        <div class="actions"><button id="next-question" class="button" type="button" disabled>Next</button><button id="save-score" class="button secondary" type="button" hidden>Save Score</button></div>
+      </article>
+      <aside class="card">
+        <h2>Leaderboard</h2>
+        <ol id="leaderboard" class="leaderboard"></ol>
+      </aside>
+    </section>
+  </main>
+  <footer class="footer"><div class="footer-inner"><div><h2>EduRise India</h2><p>Practice that gives students immediate clarity.</p></div><div><h2>Contact</h2><p><a href="tel:+919876543210">+91-9876543210</a><br>Bhopal, Madhya Pradesh, India</p></div><div><h2>Quick Links</h2><ul><li><a href="/courses.html">Courses</a></li><li><a href="/feedback.html">Feedback</a></li><li><a href="/contact.html">Contact</a></li></ul><p>© <span data-year></span> EduRise India</p></div></div></footer>
+</body>
+</html>
